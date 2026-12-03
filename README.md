@@ -77,6 +77,9 @@ cmake --build build
 - `docs/` contains the project documents.
 - `CMakeLists.txt` helps build the program.
 
+  <img width="206" height="356" alt="Screenshot 2026-12-03 at 10 58 56 AM" src="https://github.com/user-attachments/assets/a0c44edc-45a9-49d4-80a5-d0d92d134d36" />
+
+
 ## SDLC
 
 There are five stages in this project.
